@@ -1,32 +1,12 @@
-#!/usr/bin/env python3
-"""
-Enhanced webcam DNN face detector with:
- - Better small/distant face detection (lower confidence threshold)
- - Clear "Face" label with confidence percentage
- - Multiple detection scales for improved range
- - Image enhancement for better detection
- - Modern UI with corner markers
- - Real-time adjustable confidence
 
-Controls:
-    q - quit
-    s - save snapshot with detections
-    c - save individual face crops
-    + - increase confidence (fewer detections)
-    - - decrease confidence (more detections, better for distance)
-    h - toggle help display
-"""
-
-import cv2
-import numpy as np
-import time
-import os
+import cv2 
+import numpy as np 
+import time 
+import os 
 import argparse
-from pathlib import Path
-
 # Default model paths
-DEFAULT_PROTO = r"C:\Users\PC\Desktop\Smart-Attendance-System\CNN\deploy.prototxt"
-DEFAULT_MODEL = r"C:\Users\PC\Desktop\Smart-Attendance-System\CNN\res10_300x300_ssd_iter_140000.caffemodel"
+DEFAULT_PROTO = r"C:\Users\rimmy\OneDrive\Desktop\Smart-Attendance-System\CNN\deploy.prototxt"
+DEFAULT_MODEL = r"C:\Users\rimmy\OneDrive\Desktop\Smart-Attendance-System\CNN\res10_300x300_ssd_iter_140000.caffemodel"
 
 WINDOW_NAME = "Enhanced Face Detector"
 
